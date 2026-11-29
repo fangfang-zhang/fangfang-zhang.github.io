@@ -26,6 +26,7 @@ author_profile: true
 
 **Taught Courses**
 <ol>
+<li> AIML431: Current Topics in Artificial Intelligence</li>
 <li> AIML333: Acting, Planning, and Scheduling</li>	
 <li> AIML426: Evolutionary Computation and Learning</li>
 <li> AIML320/AIML420: Artificial Intelligence</li>
