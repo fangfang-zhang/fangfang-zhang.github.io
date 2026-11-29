@@ -76,6 +76,7 @@ author_profile: true
 
 **Summer Scholarship Projects**
 <ol>
+<li> Leonardo Riginelli, "Food Quality for King Salmon", Nov. 2026 – Feb. 2027, supervised by Dr Fangfang Zhang, Prof Bing Xue and Prof Mengjie Zhang</li> 	
 <li> Zek Brown, "Feeding Efficiency for King Salmon", Victoria University of Wellington, Nov. 2024 – Feb. 2025, supervised by Dr Fangfang Zhang, Prof Bing Xue and Prof Mengjie Zhang</li> 
 <li> Joseph Robertshaw,	“Ambulance Dispatch”, Victoria University of Wellington, Nov. 2024 – Feb. 2025, supervised by Dr Yi Mei, Dr Fangfang Zhang and Jordan MacLachlan</li>
 <li> Jiale Zhou, “Ambulance Dispatch”, Victoria University of Wellington, Nov. 2024 – Feb. 2025, supervised by Dr Yi Mei, Dr Fangfang Zhang and Jordan MacLachlan</li>
