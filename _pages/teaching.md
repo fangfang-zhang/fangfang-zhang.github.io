@@ -56,7 +56,11 @@ author_profile: true
 
 **Master Students**
 <ol>
-<li> Maria DaRocha, "Artificial Intelligence for Job Shop Scheduling", Victoria University of Wellington, Nov. 2025 – now, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang and Prof Yi Mei</li> 
+<li> Kaine Foothead, "Taxi Dispatching", Nov 2026 – now, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang</li> 	
+<li> Leonardo Riginelli, "Port Scheduling", Nov 2026 – now, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang</li> 	
+<li> Di Wu, "3D Bin Packing", Nov 2026 – now, Master of Computer Science, supervised by Dr Fangfang Zhang</li> 	
+<li> Leon Cai, "Tourism Recommendation System", Sep 2026 – now, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang</li> 
+<li> Maria DaRocha, "Artificial Intelligence for Job Shop Scheduling", Victoria University of Wellington, Nov 2025 – Mar 2026, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang and Prof Yi Mei</li> 
 <li> Shanshi Mao, "Genetic Programming and Machine Learning for Job Shop Scheduling", Victoria University of Wellington, Nov. 2024 – now, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang and Dr Yi Mei</li> 
 <li> Zek Brown, "Feeding Efficiency for King Salmon", Victoria University of Wellington, Nov. 2024 – Jun. 2025, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang, Prof Bing Xue and Prof Mengjie Zhang</li> 
 <li> Hue Luong, “Machine Learning for King Salmon Health Prediction”, Victoria University of Wellington, Nov. 2023 - Jun. 2024, Master of Artifical Intelligence, supervised by Dr Fangfang Zhang and Prof Bing Xue</li>
@@ -86,7 +90,7 @@ author_profile: true
 
 **Research Assistant**
 <ol>
-<li> Shanshi Mao, “3D Packing”, Victoria University of Wellington, Apr. 2026 – Oct. 2025, supervised by Dr Fangfang Zhang</li>	
+<li> Shanshi Mao, “3D Packing”, Victoria University of Wellington, Apr. 2026 – Oct. 2026, supervised by Dr Fangfang Zhang</li>	
 <li> Qinyu Wang, “Fine-Grained Fish Classification”, Victoria University of Wellington, Sep. 2025 – Aug. 2026, supervised by Dr Dr Fangfang Zhang, Prof Bing Xue and Prof Mengjie Zhang</li>	
 <li> William Huang,	“Genetic Programming Method for the Dynamic Electric Dial-a-ride Problem (DARP) ”, Victoria University of Wellington, Nov. 2024 – Feb. 2025, supervised by Dr Yi Mei and Dr Fangfang Zhang</li>
 </ol>
