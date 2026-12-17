@@ -20,6 +20,7 @@ ul li { padding: 5px 0px; }
 
 **Associate Editor/Editorial Board Member:** 
 <ol>
+<li><b>Associate Editor</b>, IEEE Transactions on Artificial Intelligence, Jan. 2027-present</li>		
 <li><b>Editorial Board Member</b>, Machine Learning and Knowledge Extraction, March. 2026-present</li>		
 <li><b>Associate Editor</b>, Evolutionary Intelligence, Jan. 2026-present</li>	
 <li><b>Editorial Board Member</b>, Genetic Programming and Evolvable Machines, Jan. 2025-present</li>	
